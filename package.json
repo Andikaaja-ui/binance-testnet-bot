@@ -1,0 +1,1 @@
+{"description":"Bot auto-trading Binance Futures TESTNET (uang palsu) untuk latihan scalping — default dry-run, tanpa order real","engines":{"node":">=22"},"license":"MIT","main":"bot.mjs","name":"binance-testnet-bot","private":true,"scripts":{"dry":"node bot.mjs --once --dry-run","start":"node bot.mjs --once","status":"node bot.mjs --status"},"type":"module","version":"0.1.0"}
