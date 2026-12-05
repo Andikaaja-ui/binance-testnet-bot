@@ -1,0 +1,7 @@
+# JANGAN commit file-file ini — berisi key / state lokal.
+.env
+state.json
+logs/
+*.log
+config.local.*
+secrets/
